@@ -1,5 +1,4 @@
 
-```markdown
 # Virtualização, Hipervisores e Avaliação de Desempenho no Linux
 
 Atividade prática da disciplina de **Sistemas Operacionais** (Curso de Engenharia de Computação — **IFCE**, Fortaleza – CE, 2026), baseada no **Capítulo 7 (*Virtualização e a Nuvem*)** de Tanenbaum & Bos.
@@ -38,4 +37,3 @@ Este repositório reúne o relatório técnico e a apresentação de experimento
 
 **Professor:** Ricardo Duarte Taveira  
 **Referência principal:** TANENBAUM, A. S.; BOS, H. *Sistemas Operacionais Modernos*. 4. ed. Pearson, 2016 (Capítulo 7).
-```
