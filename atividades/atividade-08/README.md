@@ -1,4 +1,4 @@
-
+Que bom que deu tudo certo! Aqui está o `README.md` pronto para copiar e colar no GitHub:
 
 ```markdown
 # Virtualização, Hipervisores e Avaliação de Desempenho no Linux
